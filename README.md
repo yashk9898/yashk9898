@@ -1,9 +1,9 @@
-<!-- Animated code-editor header -->
+<!-- Code-editor hero -->
 <div align="center">
   <img width="100%" src="./assets/hero.svg" alt="Yash Kava — Full Stack Developer" />
   <br/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=46&lines=%3E_+Building+scalable+e-commerce+%26+AI+products;%3E_+Node.js+%2F+TypeScript+%26+Python+engineer;%3E_+React.js+%2F+Next.js+%26+React+Native+(Expo);%3E_+Creator+of+ATS.AI+%26+Lerning.com;%3E_+Open+to+Full+Stack+roles+%E2%80%94+available+in+7+days" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=44&lines=%3E_+Building+scalable+e-commerce+%26+AI+products;%3E_+Node.js+%2F+TypeScript+%26+Python+engineer;%3E_+React.js+%2F+Next.js+%26+React+Native+(Expo);%3E_+Creator+of+ATS.AI+%26+Lerning.com;%3E_+Open+to+Full+Stack+roles+%E2%80%94+available+in+7+days" alt="Typing SVG" />
   </a>
   <p>
     <img src="https://komarev.com/ghpvc/?username=yashk9898&label=Profile+views&color=6366f1&style=for-the-badge" alt="Profile views" />
@@ -20,48 +20,49 @@
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 👨‍💻 About me
+## 👨‍💻 About Me
 
-```js
+Full Stack Developer specializing in production **Node.js / TypeScript** backends, **React / Next.js** web platforms, and **React Native** mobile apps—focused on clean architecture, observability, and shipping end-to-end products.
+
+```ts
 const yash = {
   role: "Full Stack Developer @ Amderon Trendz (Mar 2026 – Present)",
-  experience: "1 yr 3 mo (8-mo internship + current role)",
+  experience: "1 yr 3 mo (8-month internship + current full-time role)",
   education: "BCA, Sabarmati University (2024 – 2027)",
-  location: "Ahmedabad, Gujarat, India 🇮🇳",
-  strongest: ["Node.js", "Express", "TypeScript", "React", "Next.js", "React Native"],
-  data: ["MongoDB", "Redis"],
-  devops: ["Docker", "Nginx", "Prometheus", "Grafana"],
-  learningNow: ["PostgreSQL", "NestJS", "AWS"],
+  location: "Ahmedabad, Gujarat, India",
+  coreStack: ["TypeScript", "Node.js", "Express", "React", "Next.js", "React Native"],
+  dataAndCache: ["MongoDB", "Redis"],
+  infrastructure: ["Docker", "Nginx", "Prometheus", "Grafana"],
+  exploring: ["PostgreSQL", "NestJS", "AWS"],
   noticePeriod: "7 days",
-  lookingFor: "Full Stack / Node.js roles where I can ship real products 🚀",
 };
 ```
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🚀 Featured projects
+## 🚀 Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://crypthire-ai.vercel.app/">ATS.AI</a></h3>
-      <p>AI recruitment &amp; resume-screening engine</p>
+      <p><b>AI Recruitment &amp; Resume-Screening Engine</b></p>
       <ul>
-        <li>Multi-format resume parsing + role-fit scoring</li>
-        <li>Candidate portal + admin dashboard</li>
-        <li>Automated interview / rejection emails</li>
+        <li>Multi-format resume parsing with automated role-fit scoring</li>
+        <li>Separate candidate portal and recruiter admin dashboard</li>
+        <li>Automated interview scheduling and rejection email workflows</li>
         <li>Multi-stage non-root Docker image (&lt;200 MB) with health checks</li>
       </ul>
       <p><code>Next.js</code> <code>React 19</code> <code>TypeScript</code> <code>MongoDB Atlas</code> <code>Docker</code> <code>Tailwind</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🛍️ <a href="https://www.xtrendz.live/">xTrendz</a></h3>
-      <p>Multi-brand e-commerce platform</p>
+      <p><b>Multi-Brand E-Commerce Platform</b></p>
       <ul>
-        <li>Expo / React Native customer app</li>
-        <li>Next.js admin dashboard (orders, inventory, shipping)</li>
-        <li>Node.js API: 24+ controllers, JWT, Razorpay webhooks &amp; refunds</li>
-        <li>Redis, Docker, Nginx, Prometheus + Grafana monitoring</li>
+        <li>Cross-platform customer mobile app built with Expo / React Native</li>
+        <li>Next.js admin dashboard for orders, inventory, and shipping</li>
+        <li>Node.js API with 24+ controllers, JWT auth, and Razorpay webhooks/refunds</li>
+        <li>Production stack with Redis, Docker, Nginx, Prometheus &amp; Grafana</li>
       </ul>
       <p><code>React Native</code> <code>Next.js</code> <code>Node.js</code> <code>Razorpay</code> <code>Redis</code> <code>Docker</code></p>
     </td>
@@ -69,46 +70,47 @@ const yash = {
   <tr>
     <td width="50%" valign="top">
       <h3>🏫 <a href="https://github.com/yashkmartian-art/Lerning.com-">Lerning.com</a></h3>
-      <p>School digital control room</p>
+      <p><b>School Digital Control Room</b></p>
       <ul>
-        <li>3 role-based portals (Admin / Teacher / Student) with RBAC + JWT</li>
-        <li>Real-time messaging with Socket.IO</li>
-        <li>Zoom API scheduled live classes</li>
-        <li>20+ modules: MCQ grading engine, attendance, fees, salary, node-cron jobs</li>
+        <li>3 role-based portals (Admin, Teacher, Student) with RBAC + JWT</li>
+        <li>Real-time messaging powered by Socket.IO</li>
+        <li>Automated live class scheduling via Zoom API</li>
+        <li>20+ modules: MCQ grading engine, attendance, fees, payroll, cron jobs</li>
       </ul>
       <p><code>React</code> <code>Next.js</code> <code>Node.js</code> <code>MongoDB</code> <code>Socket.IO</code> <code>Zoom API</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>🏢 <a href="https://cryptware.vercel.app/">Cryptware</a></h3>
-      <p>Interactive 3D IT-company website</p>
+      <p><b>Interactive 3D IT-Company Website</b></p>
       <ul>
-        <li>Immersive 3D / WebGL scenes and fluid controls</li>
-        <li>Responsive multi-section layouts</li>
-        <li>Deployed on Vercel</li>
+        <li>Immersive 3D / WebGL scenes with fluid interactive controls</li>
+        <li>Responsive multi-section layout optimized for performance</li>
+        <li>Deployed on Vercel · <a href="https://github.com/yashk9898/Cryptware">Source code →</a></li>
       </ul>
-      <p><code>JavaScript</code> <code>WebGL / CSS3</code> <code>HTML5</code> <code>Vercel</code></p>
-      <p><a href="https://github.com/yashk9898/Cryptware">Source code →</a></p>
+      <p><code>JavaScript</code> <code>WebGL</code> <code>CSS3</code> <code>HTML5</code> <code>Vercel</code></p>
     </td>
   </tr>
 </table>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🛠️ Tech stack
+## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,redis,docker,nginx,grafana,prometheus,tailwind,redux,git,vercel&perline=8" alt="Skills" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,redis,docker,nginx,grafana,prometheus,tailwind,redux,git,vercel&perline=8" alt="Core stack" />
   <br/><br/>
-  <img src="https://skillicons.dev/icons?i=java,spring,py,postgres,bootstrap,html,css&perline=7" alt="Also worked with" />
-  <br/>
-  <sub><b>Daily drivers:</b> first row · <b>Working knowledge / learning:</b> second row</sub>
+  <img src="https://skillicons.dev/icons?i=java,spring,py,postgres,bootstrap,html,css&perline=7" alt="Additional technologies" />
+  <br/><br/>
+  <sub><b>Core Stack:</b> top · <b>Working Knowledge &amp; Exploring:</b> bottom</sub>
 </div>
 
-**Integrations:** Razorpay · Socket.IO · Zoom API · Nodemailer · Twilio · JWT
+<p align="center">
+  <b>Integrations:</b> Razorpay · Socket.IO · Zoom API · Nodemailer · Twilio · JWT
+</p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📊 GitHub stats
+## 📊 GitHub Stats
 
 <div align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=yashk9898&show_icons=true&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=0ea5e9&text_color=e2e8f0&ring_color=6366f1&count_private=true&include_all_commits=true" alt="GitHub stats" />
@@ -127,18 +129,17 @@ const yash = {
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📫 Let's connect
+## 📫 Let's Connect
 
 <div align="center">
-  <p>I'm open to <b>Full Stack / Node.js / React</b> roles (Ahmedabad, hybrid or remote) and freelance projects.</p>
+  <p>Open to <b>Full Stack</b> and <b>Node.js / TypeScript</b> roles (Ahmedabad hybrid or remote) as well as select freelance engagements.</p>
   <p>
     <a href="mailto:yashkava98@gmail.com"><img src="https://img.shields.io/badge/Email-yashkava98%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="tel:+919099492667"><img src="https://img.shields.io/badge/Phone-%2B91_90994_92667-22c55e?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" /></a>
     <a href="https://www.xtrendz.live/"><img src="https://img.shields.io/badge/xTrendz-xtrendz.live-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="xTrendz" /></a>
     <a href="https://www.linkedin.com/in/yash-kava-a20b38381/"><img src="https://img.shields.io/badge/LinkedIn-yash--kava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
-</div>
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:06B6D4,50:0EA5E9,100:6366F1&section=footer" alt="footer" />
+  <br/>
+  <img src="./assets/divider.svg" width="100%" alt="" />
+  <sub>© Yash Kava · Engineered with TypeScript, Node.js &amp; Coffee</sub>
 </div>
