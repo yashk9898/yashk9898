@@ -1,8 +1,9 @@
-<!-- Animated header -->
+<!-- Animated code-editor header -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:6366F1,50:0EA5E9,100:06B6D4&text=Yash%20Kava&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=Full%20Stack%20Developer%20%C2%B7%20Node.js%20%C2%B7%20React%20%C2%B7%20Next.js%20%C2%B7%20React%20Native&descSize=18&descAlignY=58" alt="Yash Kava header" />
+  <img width="100%" src="./assets/hero.svg" alt="Yash Kava — Full Stack Developer" />
+  <br/>
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=24&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=760&height=50&lines=Building+scalable+e-commerce+%26+AI+products;Node.js+%2F+TypeScript+backend+engineer;React.js+%2F+Next.js+%26+React+Native+(Expo);Creator+of+ATS.AI+%26+Lerning.com;Open+to+Full+Stack+roles+%E2%80%94+available+in+7+days" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=46&lines=%3E_+Building+scalable+e-commerce+%26+AI+products;%3E_+Node.js+%2F+TypeScript+%26+Python+engineer;%3E_+React.js+%2F+Next.js+%26+React+Native+(Expo);%3E_+Creator+of+ATS.AI+%26+Lerning.com;%3E_+Open+to+Full+Stack+roles+%E2%80%94+available+in+7+days" alt="Typing SVG" />
   </a>
   <p>
     <img src="https://komarev.com/ghpvc/?username=yashk9898&label=Profile+views&color=6366f1&style=for-the-badge" alt="Profile views" />
@@ -10,10 +11,10 @@
     <img src="https://img.shields.io/badge/Based_in-Ahmedabad%2C_India-0ea5e9?style=for-the-badge" alt="Ahmedabad" />
   </p>
   <p>
-    <a href="https://www.xtrendz.live"><img src="https://img.shields.io/badge/Portfolio-xtrendz.live-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.xtrendz.live"><img src="https://img.shields.io/badge/xTrendz-Live_Project-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="xTrendz" /></a>
     <a href="https://crypthire-ai.vercel.app"><img src="https://img.shields.io/badge/ATS.AI-Live_Demo-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="ATS.AI" /></a>
     <a href="https://www.linkedin.com/in/yash-kava-a20b38381/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-    <a href="mailto:yashkava98@gmail.com"><img src="https://img.shields.io/badge/Email-yashkava98%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="mailto:yashkava98@gmail.com"><img src="https://img.shields.io/badge/Email-Gmail-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
@@ -133,7 +134,7 @@ const yash = {
   <p>
     <a href="mailto:yashkava98@gmail.com"><img src="https://img.shields.io/badge/Email-yashkava98%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
     <a href="tel:+919099492667"><img src="https://img.shields.io/badge/Phone-%2B91_90994_92667-22c55e?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" /></a>
-    <a href="https://www.xtrendz.live/"><img src="https://img.shields.io/badge/Portfolio-xtrendz.live-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.xtrendz.live/"><img src="https://img.shields.io/badge/xTrendz-xtrendz.live-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="xTrendz" /></a>
     <a href="https://www.linkedin.com/in/yash-kava-a20b38381/"><img src="https://img.shields.io/badge/LinkedIn-yash--kava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   </p>
 </div>
