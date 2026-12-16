@@ -44,6 +44,19 @@ const yash = {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>💼 <a href="https://amderon-seven.vercel.app/">Amderon Investment Advisory</a></h3>
+      <p><b>Boutique Investment Advisory &amp; Operating Platform — "Capital that operates."</b></p>
+      <ul>
+        <li>Interactive <b>3D Hybrid Model</b> with orbit &amp; node selection across three pillars: SME Angel Capital, Fractional CFO, and Wealth Management</li>
+        <li>Custom scroll-progress bar featuring a multi-frame animated bull-runner and filterable practice memoranda</li>
+        <li>Institutional architecture &amp; decision firewall UI pairing AI-assisted research with human fiduciary governance</li>
+        <li>Confidential mandate inquiry flow and investor co-investment desk deployed on Vercel</li>
+      </ul>
+      <p><code>Next.js</code> <code>React</code> <code>3D Interactive UI</code> <code>CSS3</code> <code>Vercel</code></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🤖 <a href="https://crypthire-ai.vercel.app/">ATS.AI</a></h3>
       <p><b>AI Recruitment &amp; Resume-Screening Engine</b></p>
