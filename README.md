@@ -17,6 +17,8 @@
   </p>
 </div>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## 👨‍💻 About me
 
 ```js
@@ -33,6 +35,8 @@ const yash = {
   lookingFor: "Full Stack / Node.js roles where I can ship real products 🚀",
 };
 ```
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured projects
 
@@ -87,6 +91,8 @@ const yash = {
   </tr>
 </table>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
 ## 🛠️ Tech stack
 
 <div align="center">
@@ -98,6 +104,8 @@ const yash = {
 </div>
 
 **Integrations:** Razorpay · Socket.IO · Zoom API · Nodemailer · Twilio · JWT
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📊 GitHub stats
 
@@ -115,6 +123,8 @@ const yash = {
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/yashk9898/yashk9898/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📫 Let's connect
 
