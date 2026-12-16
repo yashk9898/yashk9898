@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="180" viewBox="0 0 360 180" fill="none" role="img" aria-label="Most Used Languages: TypeScript 60%, Python 40%">
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="25" y="56" width="310" height="10" rx="5" />
+    </clipPath>
+  </defs>
+
+  <rect width="360" height="180" rx="6" fill="#0d1117" />
+
+  <text x="25" y="36" fill="#6366f1" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="18" font-weight="600">
+    Most Used Languages
+  </text>
+
+  <!-- 60% TypeScript (186px) + 40% Python (124px) = 310px -->
+  <g clip-path="url(#bar-clip)">
+    <rect x="25" y="56" width="186" height="10" fill="#3178c6" />
+    <rect x="211" y="56" width="124" height="10" fill="#ffd43b" />
+  </g>
+
+  <!-- TypeScript -->
+  <circle cx="31" cy="95" r="5" fill="#3178c6" />
+  <text x="44" y="99" fill="#e2e8f0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="600">
+    TypeScript
+  </text>
+  <text x="335" y="99" text-anchor="end" fill="#94a3b8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="500">
+    60.00%
+  </text>
+
+  <!-- Python -->
+  <circle cx="31" cy="126" r="5" fill="#ffd43b" />
+  <text x="44" y="130" fill="#e2e8f0" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="600">
+    Python
+  </text>
+  <text x="335" y="130" text-anchor="end" fill="#94a3b8" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13" font-weight="500">
+    40.00%
+  </text>
+
+  <text x="25" y="159" fill="#64748b" font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="11">
+    Primary stack · Full-stack TypeScript &amp; Python tooling
+  </text>
+</svg>

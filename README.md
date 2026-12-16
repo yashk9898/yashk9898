@@ -102,14 +102,14 @@ const yash = {
 ## 📊 GitHub stats
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yashk9898&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&count_private=true" alt="GitHub stats" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashk9898&layout=compact&theme=radical&hide_border=true&bg_color=0d1117" alt="Top languages" />
-  <br/>
-  <img height="170" src="https://streak-stats.demolab.com?user=yashk9898&theme=radical&hide_border=true&background=0d1117&ring=6366f1&fire=0ea5e9&currStreakNum=6366f1&sideNums=f8fafc&currStreakLabel=0ea5e9" alt="Streak" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=yashk9898&show_icons=true&hide_border=true&bg_color=0d1117&title_color=6366f1&icon_color=0ea5e9&text_color=e2e8f0&ring_color=6366f1&count_private=true&include_all_commits=true" alt="GitHub stats" />
+  <img height="180" src="./assets/top-langs.svg" alt="Most used languages: TypeScript 60%, Python 40%" />
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yashk9898&bg_color=0d1117&color=6366f1&line=0ea5e9&point=ffffff&area=true&area_color=6366f1&hide_border=true" alt="Contribution graph" />
-  <br/>
-  <!-- Animated snake: needs the workflow in .github/workflows/snake.yml (included separately) -->
+  <img height="170" src="https://streak-stats.demolab.com?user=yashk9898&hide_border=true&background=0d1117&ring=6366f1&fire=0ea5e9&currStreakNum=6366f1&sideNums=f8fafc&currStreakLabel=0ea5e9&sideLabels=94a3b8&dates=64748b&stroke=1e293b" alt="Streak" />
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/6366f1/yashk9898" alt="Contribution graph" />
+  <br/><br/>
+  <!-- Animated snake: needs the workflow in .github/workflows/snake.yml -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yashk9898/yashk9898/output/github-contribution-grid-snake-dark.svg" />
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/yashk9898/yashk9898/output/github-contribution-grid-snake.svg" />
@@ -118,12 +118,15 @@ const yash = {
 
 ## 📫 Let's connect
 
-I'm open to Full Stack / Node.js / React roles (Ahmedabad, hybrid or remote) and small freelance projects.
-
-- 📧 **Email:** [yashkava98@gmail.com](mailto:yashkava98@gmail.com)
-- 📞 **Phone:** +91 90994 92667
-- 🌐 **Portfolio:** [xtrendz.live](https://www.xtrendz.live/)
-- 💼 **LinkedIn:** [yash-kava](https://www.linkedin.com/in/yash-kava-a20b38381/)
+<div align="center">
+  <p>I'm open to <b>Full Stack / Node.js / React</b> roles (Ahmedabad, hybrid or remote) and freelance projects.</p>
+  <p>
+    <a href="mailto:yashkava98@gmail.com"><img src="https://img.shields.io/badge/Email-yashkava98%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="tel:+919099492667"><img src="https://img.shields.io/badge/Phone-%2B91_90994_92667-22c55e?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" /></a>
+    <a href="https://www.xtrendz.live/"><img src="https://img.shields.io/badge/Portfolio-xtrendz.live-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/yash-kava-a20b38381/"><img src="https://img.shields.io/badge/LinkedIn-yash--kava-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  </p>
+</div>
 
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:06B6D4,50:0EA5E9,100:6366F1&section=footer" alt="footer" />
