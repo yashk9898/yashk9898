@@ -11,6 +11,7 @@
     <img src="https://img.shields.io/badge/Based_in-Ahmedabad%2C_India-0ea5e9?style=for-the-badge" alt="Ahmedabad" />
   </p>
   <p>
+    <a href="https://amderon-seven.vercel.app/"><img src="https://img.shields.io/badge/Amderon-Live_3D_Site-14427E?style=for-the-badge&logo=vercel&logoColor=white" alt="Amderon" /></a>
     <a href="https://www.xtrendz.live"><img src="https://img.shields.io/badge/xTrendz-Live_Project-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="xTrendz" /></a>
     <a href="https://crypthire-ai.vercel.app"><img src="https://img.shields.io/badge/ATS.AI-Live_Demo-6366f1?style=for-the-badge&logo=vercel&logoColor=white" alt="ATS.AI" /></a>
     <a href="https://www.linkedin.com/in/yash-kava-a20b38381/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -46,14 +47,14 @@ const yash = {
   <tr>
     <td colspan="2" valign="top">
       <h3>💼 <a href="https://amderon-seven.vercel.app/">Amderon Investment Advisory</a></h3>
-      <p><b>Boutique Investment Advisory &amp; Operating Platform — "Capital that operates."</b></p>
+      <p><b>Investment Advisory &amp; Operating Platform — "Wealth with wisdom."</b></p>
       <ul>
-        <li>Interactive <b>3D Hybrid Model</b> with orbit &amp; node selection across three pillars: SME Angel Capital, Fractional CFO, and Wealth Management</li>
-        <li>Custom scroll-progress bar featuring a multi-frame animated bull-runner and filterable practice memoranda</li>
-        <li>Institutional architecture &amp; decision firewall UI pairing AI-assisted research with human fiduciary governance</li>
-        <li>Confidential mandate inquiry flow and investor co-investment desk deployed on Vercel</li>
+        <li>Interactive <b>Three.js 3D Hybrid Model</b> with orbit &amp; node selection across SME Angel Capital, Fractional CFO, and Wealth Management</li>
+        <li><b>128-candle 3D Stock Market Environment</b> with Catmull-Rom curved EMA/MA trendlines, volume histogram, and scroll-synced Bull/Bear market regime</li>
+        <li>Direction-aware <b>Bull &amp; Bear navbar runner</b> with sequential stride stepping and victory roar animations at page ends</li>
+        <li>macOS-inspired <b>Liquid Glass UI</b>, animated handwritten SVG hero, and responsive mobile/desktop layout deployed on Vercel · <a href="https://github.com/yashk9898/amderon">Source →</a></li>
       </ul>
-      <p><code>Next.js</code> <code>React</code> <code>3D Interactive UI</code> <code>CSS3</code> <code>Vercel</code></p>
+      <p><code>Next.js 15</code> <code>React 19</code> <code>Three.js</code> <code>Liquid Glass UI</code> <code>CSS3</code> <code>Vercel</code></p>
     </td>
   </tr>
   <tr>
@@ -118,7 +119,7 @@ const yash = {
 </div>
 
 <p align="center">
-  <b>Integrations:</b> Razorpay · Socket.IO · Zoom API · Nodemailer · Twilio · JWT
+  <b>Integrations &amp; Graphics:</b> Three.js / WebGL · Razorpay · Socket.IO · Zoom API · Nodemailer · Twilio · JWT
 </p>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
