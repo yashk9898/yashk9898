@@ -1,6 +1,6 @@
 <!-- Code-editor hero -->
 <div align="center">
-  <img width="100%" src="./assets/hero.svg?v=3" alt="Yash Kava — Full Stack Developer" />
+  <img width="100%" src="./assets/hero.svg?v=4" alt="Yash Kava — Full Stack Developer" />
   <br/>
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=44&lines=%3E_+Building+scalable+e-commerce+%26+AI+products;%3E_+Node.js+%2F+TypeScript+%26+Python+engineer;%3E_+React.js+%2F+Next.js+%26+React+Native+(Expo);%3E_+Creator+of+ATS.AI+%26+Lerning.com;%3E_+Open+to+Full+Stack+roles+%E2%80%94+available+in+7+days" alt="Typing SVG" />
@@ -27,7 +27,7 @@ Full Stack Developer specializing in production **Node.js / TypeScript** backend
 ```ts
 const yash = {
   role: "Full Stack Developer @ Amderon Trendz (Mar 2026 – Present)",
-  experience: "1 yr 3 mo (8-month internship + current full-time role)",
+  experience: "2+ years (internship + full-time product engineering)",
   education: "BCA, Sabarmati University (2024 – 2027)",
   location: "Ahmedabad, Gujarat, India",
   coreStack: ["TypeScript", "Node.js", "Express", "React", "Next.js", "React Native"],
